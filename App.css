@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+.container {
+  width: 450px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  margin-top: 40px;
+  border-radius: 10px;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+}
+
+.task-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fafafa;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Priority Colors */
+.priority.low {
+  color: green;
+}
+.priority.medium {
+  color: orange;
+}
+.priority.high {
+  color: red;
+}
+
+button {
+  cursor: pointer;
+}
